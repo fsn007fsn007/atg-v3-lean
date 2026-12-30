@@ -1,0 +1,328 @@
+{
+  "klo": 6,
+  "khi": 50,
+  "finite_cases": 7368,
+  "counts": {
+    "pair": 834,
+    "balance": 5431,
+    "binpack": 428,
+    "certificate": 675
+  },
+  "frontiers": {
+    "6": {
+      "analytic_from_n": 13,
+      "pair": 3,
+      "balance": 7,
+      "binpack": 2
+    },
+    "7": {
+      "analytic_from_n": 17,
+      "pair": 4,
+      "balance": 10,
+      "certificate": 1,
+      "binpack": 1
+    },
+    "8": {
+      "analytic_from_n": 22,
+      "pair": 5,
+      "balance": 14,
+      "certificate": 1,
+      "binpack": 1
+    },
+    "9": {
+      "analytic_from_n": 27,
+      "pair": 5,
+      "balance": 18,
+      "certificate": 1,
+      "binpack": 2
+    },
+    "10": {
+      "analytic_from_n": 33,
+      "pair": 6,
+      "balance": 21,
+      "certificate": 2,
+      "binpack": 3
+    },
+    "11": {
+      "analytic_from_n": 39,
+      "pair": 7,
+      "balance": 26,
+      "certificate": 3,
+      "binpack": 2
+    },
+    "12": {
+      "analytic_from_n": 44,
+      "pair": 7,
+      "balance": 30,
+      "certificate": 3,
+      "binpack": 3
+    },
+    "13": {
+      "analytic_from_n": 51,
+      "pair": 8,
+      "balance": 32,
+      "certificate": 4,
+      "binpack": 6
+    },
+    "14": {
+      "analytic_from_n": 57,
+      "pair": 9,
+      "balance": 40,
+      "certificate": 4,
+      "binpack": 3
+    },
+    "15": {
+      "analytic_from_n": 63,
+      "pair": 10,
+      "balance": 43,
+      "certificate": 4,
+      "binpack": 5
+    },
+    "16": {
+      "analytic_from_n": 70,
+      "pair": 10,
+      "balance": 50,
+      "certificate": 6,
+      "binpack": 3
+    },
+    "17": {
+      "analytic_from_n": 77,
+      "pair": 11,
+      "balance": 53,
+      "certificate": 7,
+      "binpack": 5
+    },
+    "18": {
+      "analytic_from_n": 83,
+      "pair": 12,
+      "balance": 58,
+      "certificate": 7,
+      "binpack": 5
+    },
+    "19": {
+      "analytic_from_n": 90,
+      "pair": 12,
+      "balance": 64,
+      "certificate": 8,
+      "binpack": 5
+    },
+    "20": {
+      "analytic_from_n": 98,
+      "pair": 13,
+      "balance": 73,
+      "certificate": 8,
+      "binpack": 3
+    },
+    "21": {
+      "analytic_from_n": 105,
+      "pair": 14,
+      "balance": 71,
+      "certificate": 9,
+      "binpack": 10
+    },
+    "22": {
+      "analytic_from_n": 112,
+      "pair": 14,
+      "balance": 79,
+      "certificate": 10,
+      "binpack": 8
+    },
+    "23": {
+      "analytic_from_n": 119,
+      "pair": 15,
+      "balance": 86,
+      "certificate": 10,
+      "binpack": 7
+    },
+    "24": {
+      "analytic_from_n": 127,
+      "pair": 16,
+      "balance": 91,
+      "certificate": 12,
+      "binpack": 7
+    },
+    "25": {
+      "analytic_from_n": 135,
+      "pair": 16,
+      "balance": 94,
+      "certificate": 13,
+      "binpack": 11
+    },
+    "26": {
+      "analytic_from_n": 142,
+      "pair": 17,
+      "balance": 96,
+      "certificate": 15,
+      "binpack": 13
+    },
+    "27": {
+      "analytic_from_n": 150,
+      "pair": 18,
+      "balance": 108,
+      "certificate": 14,
+      "binpack": 9
+    },
+    "28": {
+      "analytic_from_n": 158,
+      "pair": 19,
+      "balance": 118,
+      "certificate": 14,
+      "binpack": 6
+    },
+    "29": {
+      "analytic_from_n": 166,
+      "pair": 19,
+      "balance": 122,
+      "certificate": 15,
+      "binpack": 9
+    },
+    "30": {
+      "analytic_from_n": 174,
+      "pair": 20,
+      "balance": 127,
+      "certificate": 15,
+      "binpack": 11
+    },
+    "31": {
+      "analytic_from_n": 182,
+      "pair": 21,
+      "balance": 132,
+      "certificate": 16,
+      "binpack": 12
+    },
+    "32": {
+      "analytic_from_n": 190,
+      "pair": 21,
+      "balance": 143,
+      "certificate": 17,
+      "binpack": 8
+    },
+    "33": {
+      "analytic_from_n": 198,
+      "pair": 22,
+      "balance": 148,
+      "certificate": 19,
+      "binpack": 8
+    },
+    "34": {
+      "analytic_from_n": 206,
+      "pair": 23,
+      "balance": 152,
+      "certificate": 18,
+      "binpack": 12
+    },
+    "35": {
+      "analytic_from_n": 215,
+      "pair": 23,
+      "balance": 155,
+      "certificate": 21,
+      "binpack": 15
+    },
+    "36": {
+      "analytic_from_n": 223,
+      "pair": 24,
+      "balance": 163,
+      "certificate": 20,
+      "binpack": 15
+    },
+    "37": {
+      "analytic_from_n": 231,
+      "pair": 25,
+      "balance": 169,
+      "certificate": 25,
+      "binpack": 11
+    },
+    "38": {
+      "analytic_from_n": 240,
+      "pair": 25,
+      "balance": 178,
+      "certificate": 22,
+      "binpack": 14
+    },
+    "39": {
+      "analytic_from_n": 248,
+      "pair": 26,
+      "balance": 186,
+      "certificate": 22,
+      "binpack": 13
+    },
+    "40": {
+      "analytic_from_n": 257,
+      "pair": 27,
+      "balance": 191,
+      "certificate": 23,
+      "binpack": 15
+    },
+    "41": {
+      "analytic_from_n": 266,
+      "pair": 28,
+      "balance": 202,
+      "certificate": 26,
+      "binpack": 9
+    },
+    "42": {
+      "analytic_from_n": 274,
+      "pair": 28,
+      "balance": 207,
+      "certificate": 24,
+      "binpack": 14
+    },
+    "43": {
+      "analytic_from_n": 283,
+      "pair": 29,
+      "balance": 205,
+      "certificate": 27,
+      "binpack": 21
+    },
+    "44": {
+      "analytic_from_n": 292,
+      "pair": 30,
+      "balance": 212,
+      "certificate": 27,
+      "binpack": 22
+    },
+    "45": {
+      "analytic_from_n": 301,
+      "pair": 30,
+      "balance": 228,
+      "certificate": 28,
+      "binpack": 14
+    },
+    "46": {
+      "analytic_from_n": 309,
+      "pair": 31,
+      "balance": 236,
+      "certificate": 26,
+      "binpack": 15
+    },
+    "47": {
+      "analytic_from_n": 318,
+      "pair": 32,
+      "balance": 242,
+      "certificate": 31,
+      "binpack": 12
+    },
+    "48": {
+      "analytic_from_n": 327,
+      "pair": 32,
+      "balance": 249,
+      "certificate": 31,
+      "binpack": 14
+    },
+    "49": {
+      "analytic_from_n": 336,
+      "pair": 33,
+      "balance": 247,
+      "certificate": 34,
+      "binpack": 21
+    },
+    "50": {
+      "analytic_from_n": 345,
+      "pair": 34,
+      "balance": 255,
+      "certificate": 32,
+      "binpack": 23
+    }
+  },
+  "seconds": 5.661718882000059
+}

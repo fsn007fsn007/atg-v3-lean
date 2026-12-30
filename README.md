@@ -2,7 +2,7 @@
 
 Lean 4 (`v4.38.0-rc1`) + Mathlib (`v4.38.0-rc1`) formalisation of the
 combinatorial results of *Arithmetic Tensor Geometry, Version 3*
-(F. Alasmari). The local–global threshold of Version 2 is formalised
+(F. Alasmari), doi:[10.5281/zenodo.25802873](https://doi.org/10.5281/zenodo.25802873). The local–global threshold of Version 2 is formalised
 separately in
 [integral-diagonal-tensors-lean](https://github.com/fsn007fsn007/integral-diagonal-tensors-lean).
 
@@ -54,6 +54,7 @@ formalised; only the 3-CM conclusion is.
 * `ATG/PwwMean.lean` — strict mean range via the Green identity.
 * `ATG/Pww.lean` — peeling induction, Theorem gen_pww.
 * `PaperLib/`, `TauCeti/` — vendored dependencies (see `NOTICE`).
+* `verification/` — the computational verification scripts cited in the paper, with their results (see `verification/README.md`). Not part of the Lean build.
 
 ## Build
 

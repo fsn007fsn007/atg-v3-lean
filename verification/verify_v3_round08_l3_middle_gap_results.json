@@ -1,0 +1,18 @@
+{
+  "k_range": [
+    151,
+    269
+  ],
+  "total_tested": 119,
+  "passed_zero_lp": 118,
+  "passed_lp_fallback": 1,
+  "lp_fallback_ks": [
+    188
+  ],
+  "total_passed": 119,
+  "failed_ks": [],
+  "max_marginal_l1_err": 2.7661617031090458e-14,
+  "MIDDLE_GAP_119_OF_119_PASS": true,
+  "CONTIGUOUS_4_TO_450_TOTAL": "447/447",
+  "seconds": 5.828
+}

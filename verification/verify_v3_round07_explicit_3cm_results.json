@@ -1,0 +1,33 @@
+{
+  "k_range": [
+    270,
+    450
+  ],
+  "total_tested": 181,
+  "explicit_zero_lp_certs_passed": 181,
+  "passed_by_k_mod_3": {
+    "0": 61,
+    "1": 60,
+    "2": 60
+  },
+  "failed_ks": [],
+  "max_marginal_l1_err": 3.4281151687423106e-14,
+  "ALL_181_EXPLICIT_CERTS_PASS": true,
+  "naive_cS_counterexample": {
+    "S": 7,
+    "A": [
+      1.0,
+      3.8,
+      3.8,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "C7": 0.0,
+    "C4_after_peel": -0.2,
+    "REFUTED_NAIVE_INVARIANT": true
+  },
+  "seconds": 12.731
+}

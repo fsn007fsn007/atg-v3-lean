@@ -1,0 +1,31 @@
+{
+  "k": 7,
+  "params": [
+    [
+      19,
+      20
+    ],
+    [
+      17,
+      20
+    ],
+    [
+      6999,
+      10000
+    ]
+  ],
+  "N": 4000000,
+  "one_copy_counts": {
+    "1": 9003,
+    "2": 243071,
+    "3": 1487249,
+    "4": 2260677
+  },
+  "mean": "34999/10000",
+  "two_copy_total_slot_count": 8000000,
+  "available_total_deficit": 800,
+  "size_1_slots": 18006,
+  "necessary_total_deficit": 4502,
+  "verdict": "NO 2/4 partition for this PB distribution",
+  "applicability": "not actual occupancy distribution, not a counterexample to the tensor conjecture"
+}

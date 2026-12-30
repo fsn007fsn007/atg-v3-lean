@@ -1,0 +1,250 @@
+{
+  "round": 18,
+  "date": "2026-12-28",
+  "elapsed_sec": 27.36,
+  "ZERO_FORMAL_GAPS_CERTIFIED": true,
+  "baseline_round17_K3_full": 66954401,
+  "baseline_round16_K3_full": 1080468750,
+  "certified_K3_full": 5350927,
+  "speedup_factor_vs_round17": 12.512673224658082,
+  "speedup_factor_vs_round16": 201.92178850505715,
+  "cover_summary": {
+    "delta": 0.08,
+    "c_quad_lower_bound": 0.9279301798469551,
+    "M4_radial_coeff": 2.2313585289630433,
+    "num_boxes": 385,
+    "max_rho_far": 0.9996956992911545
+  },
+  "certified_K3_full_details": {
+    "kmin": 5350927,
+    "sig_lo": 732.06379432401,
+    "alpha": 0.82,
+    "d_split_ratio": 1.01,
+    "L_in_ratio": 1.0,
+    "j0": 600,
+    "d_split": 606,
+    "d_far": 2343,
+    "d_res": 600,
+    "z_split": 0.8277967093832065,
+    "z_res": 0.8196007023596105,
+    "L_in_lo": 598,
+    "s2a_y_enters_core": true,
+    "delta": 0.08,
+    "A_gauss": 7.0,
+    "D_far": 3.2,
+    "C_res": 5.25,
+    "C_core": 25.0,
+    "cap_core": 0.9658499707350162,
+    "cap_tail_inner": 1.0,
+    "cap_tail_outer": 0.9928284938543535,
+    "c_quad": 0.9279301798469551,
+    "M4_rad_B0": 1.1185022067772248,
+    "num_far_boxes": 385,
+    "rho_far_max": 0.9996956992911545,
+    "c_curv_main": 0.09189224744791956,
+    "err_total_sig3": 0.0004187001946062808,
+    "c_curv_net": 0.09147354725331328,
+    "dm_round_hi": 0.5,
+    "err_pt_1_sig1": 1.2999402824134457e-06,
+    "err_pt_far_sig1": 0.0,
+    "M_shoulder_both": 0.0009420625389762297,
+    "s0_boundary_ratio": 0.021938229367938707,
+    "s0_induction_step": 0.9893193100126558,
+    "s0_max_orig_frac": 0.08775291747175483,
+    "S0_CERTIFIED": true,
+    "mode_margin_sig1": 0.031845051547342546,
+    "mode_certified": true,
+    "flatcap_le_edge_margin_sig1": 0.007676740265023014,
+    "flatcap_le_edge_certified": true,
+    "core_s2a_surplus_margin_sig1": 0.006856366213136773,
+    "core_s2a_surplus_ok": true,
+    "z_shoulder_hi": 0.8640644197382853,
+    "S1_MONOTONE_FLATCAP_CERT": true,
+    "s2a_partition": {
+      "M": 80,
+      "N_u": 20,
+      "covered_ints": 1737,
+      "certified_count": 80,
+      "all_subintervals_certified": true,
+      "disjoint_core_halves_ok": true,
+      "disjoint_margin_ints": 8,
+      "d_core_hit": 1199,
+      "z_core_hit": 1.6378354035486213,
+      "mult1_subintervals": 52,
+      "mult2_subintervals": 28,
+      "M_S2A_side_total": 0.0021643990952449144,
+      "dent_S2A_sig3": 0.08175287948613402,
+      "mass_drop_S2A_sig1": 0.0068531893143755785,
+      "worst_subinterval": {
+        "i": 25,
+        "d_interval": [
+          1148,
+          1170
+        ],
+        "z_interval": [
+          1.5681693438480544,
+          1.5982213696012402
+        ],
+        "s0_active": true,
+        "core_mult": 2,
+        "avail_lb": 4.789297183273287,
+        "demand_ub": 4.768151892320615,
+        "gap_lb": 0.021145290952671324
+      },
+      "sample_subintervals": [
+        {
+          "i": 0,
+          "d_interval": [
+            606,
+            627
+          ],
+          "z_interval": [
+            0.8278,
+            0.8565
+          ],
+          "s0_active": false,
+          "core_mult": 2,
+          "avail_lb": 5.25,
+          "demand_ub": 5.00437,
+          "gap_lb": 0.24563
+        },
+        {
+          "i": 20,
+          "d_interval": [
+            1040,
+            1061
+          ],
+          "z_interval": [
+            1.4206,
+            1.4493
+          ],
+          "s0_active": false,
+          "core_mult": 2,
+          "avail_lb": 5.25,
+          "demand_ub": 4.89064,
+          "gap_lb": 0.35936
+        },
+        {
+          "i": 40,
+          "d_interval": [
+            1474,
+            1496
+          ],
+          "z_interval": [
+            2.0135,
+            2.0435
+          ],
+          "s0_active": true,
+          "core_mult": 1,
+          "avail_lb": 4.7893,
+          "demand_ub": 4.51816,
+          "gap_lb": 0.27114
+        },
+        {
+          "i": 60,
+          "d_interval": [
+            1908,
+            1930
+          ],
+          "z_interval": [
+            2.6063,
+            2.6364
+          ],
+          "s0_active": true,
+          "core_mult": 1,
+          "avail_lb": 4.7893,
+          "demand_ub": 4.49964,
+          "gap_lb": 0.28966
+        },
+        {
+          "i": 79,
+          "d_interval": [
+            2321,
+            2343
+          ],
+          "z_interval": [
+            3.1705,
+            3.2005
+          ],
+          "s0_active": true,
+          "core_mult": 1,
+          "avail_lb": 4.7893,
+          "demand_ub": 0.10839,
+          "gap_lb": 4.68091
+        }
+      ]
+    },
+    "S2A_NONNEG_CERT": true,
+    "s2b_partition": {
+      "K_2b": 30,
+      "covered_ints": 6,
+      "M_S2B_total": 0.0002148893891503563,
+      "M_S2B_reserve_total": 3.342463242225571e-05,
+      "dent_S2B_sig3": 0.009581867799334724,
+      "mass_drop_S2B_sig1": 0.00039692350920880466,
+      "sample_subintervals": [
+        {
+          "i": 29,
+          "d_interval": [
+            605,
+            606
+          ],
+          "n_int": 1,
+          "z_interval": [
+            0.8264,
+            0.8278
+          ],
+          "L_mid_lo": 592,
+          "has_reserve": true,
+          "m_i_ub": 3.580056979053325e-05,
+          "dent_i_ub": 0.0016165381483757256
+        }
+      ]
+    },
+    "M_S2A_side_total": 0.0021643990952449144,
+    "M_S2B_total": 0.0002148893891503563,
+    "dent_S2A_sig3": 0.08175287948613402,
+    "dent_S2B_sig3": 0.009581867799334724,
+    "mass_drop_S2A_sig1": 0.0068531893143755785,
+    "mass_drop_S2B_sig1": 0.00039692350920880466,
+    "net_curv_margin_sig3": 0.0001387999678445287,
+    "q_post_coeff_sig1": 0.0013743736189933556,
+    "ALL_CERTIFIED": true,
+    "frontier_params": {
+      "kmin": 5350927,
+      "lambda_iv": [
+        1.0986119991283416,
+        1.0986122886681096
+      ],
+      "p_iv": [
+        0.3333333333333333,
+        0.33333342984660325
+      ],
+      "mean_shift_iv": [
+        -0.1831021239391965,
+        -0.18310199045643533
+      ],
+      "c2_iv": [
+        0.10015412263334304,
+        0.1001542513177076
+      ],
+      "c3_iv": [
+        0.00473227537083927,
+        0.00473330927024606
+      ],
+      "c4_iv": [
+        -0.011063622649252099,
+        -0.01102390944419325
+      ]
+    }
+  },
+  "status_summary": {
+    "core_curvature_2d_box_cover_40dps_iv": "PROVED (40-dps mpmath.iv adaptive box cover + sectoral Faa di Bruno)",
+    "nearest_integer_shift_m_c_round_mu": "PROVED (S_target = floor(3*mu) >= k, r in {-2,-1,0,1}, |mu - m_c| <= 0.5 identically)",
+    "stage0_far_tail_halving_exact_sum": "PROVED for ALL k >= 5350927 and ALL |x-m_c| > d_far via Harper log-concavity induction",
+    "stage1_monotonicity_stepdown_flatcap_40dps_iv": "PROVED for ALL k >= 5350927 (monotone step-down cap_tail(d) + mode bracket + shoulder mass)",
+    "stage2a_disjoint_integer_partition_40dps_iv": "PROVED for ALL k >= 5350927 (40-dps mpmath.iv M=80 x N_u=20, 80/80 certified, disjoint core halves + per-subinterval core_mult in {1,2})",
+    "stage2b_integer_partition_exact_Lmid_40dps_iv": "PROVED for ALL k >= 5350927 (K_2b=30 exact integer partition, zero endpoint slack, variable L_mid_lo)",
+    "stage3_core_concavity_mass_surplus_thmC3": "PROVED for ALL k >= 5350927 and ALL k mod 3 in {0,1,2}"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "concave_triangle_3cm": {
+    "support": [
+      -1.0,
+      1.5
+    ],
+    "peak": -0.5,
+    "area": 1.0,
+    "mean": 0.0,
+    "variance": 0.291666666015625,
+    "third_moment_m3": 0.075,
+    "concave_on_support": true,
+    "PASS": true
+  },
+  "zero_surplus_edgeworth_3cm": [
+    {
+      "eps": 0.0,
+      "mean": -0.0,
+      "skew": -0.0,
+      "lp_3cm_opt": 1.0000000000000002,
+      "EXACT_3CM_PASS": true
+    },
+    {
+      "eps": 0.01,
+      "mean": 0.0,
+      "skew": 0.059303,
+      "lp_3cm_opt": 1.0,
+      "EXACT_3CM_PASS": true
+    },
+    {
+      "eps": 0.03,
+      "mean": 0.0,
+      "skew": 0.175144,
+      "lp_3cm_opt": 0.9999999999999998,
+      "EXACT_3CM_PASS": true
+    },
+    {
+      "eps": 0.05,
+      "mean": 0.0,
+      "skew": 0.280685,
+      "lp_3cm_opt": 0.9999999999999997,
+      "EXACT_3CM_PASS": true
+    }
+  ],
+  "tight_pair_178_195": {
+    "k": 178,
+    "n": 195,
+    "surplus_3mean_minus_k": 0.003174410563076435,
+    "dropped_mass_lt_1e14": 1.4378154873763753e-14,
+    "iterations": 251,
+    "lp_opt": 1.0000000000306604,
+    "STRICTLY_GT_1_PASS": true
+  },
+  "ROUND05_ALL_PASS": true,
+  "seconds": 12.564
+}

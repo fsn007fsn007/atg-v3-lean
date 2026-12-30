@@ -1,0 +1,137 @@
+{
+  "d4_vs_d5_witness": {
+    "a": [
+      30,
+      154,
+      273,
+      715
+    ],
+    "b": [
+      1,
+      1
+    ],
+    "pair_gcds": {
+      "1,2": 2,
+      "1,3": 3,
+      "1,4": 5,
+      "2,3": 7,
+      "2,4": 11,
+      "3,4": 13
+    },
+    "all_pair_gcds_gt_1": true,
+    "prime_unit_counts": {
+      "2": 2,
+      "3": 2,
+      "5": 2,
+      "7": 2,
+      "11": 2,
+      "13": 2
+    },
+    "all_prime_unit_counts_ge_2": true,
+    "d4_threshold_m0": 4,
+    "d5_threshold_m0": 5,
+    "feasible_d4_by_thm_lg": true,
+    "infeasible_d5_by_lp_thm4": true
+  },
+  "theorem_a_item2_literal_bug": {
+    "d": 5,
+    "a": [
+      6,
+      10,
+      15,
+      2
+    ],
+    "b": [
+      1,
+      2
+    ],
+    "explicit_tensor_verified": true,
+    "m": 4,
+    "r": 2,
+    "m0_d_r": 5,
+    "any_ai_divides_1": false,
+    "satisfies_literal_main_v3_thm_A": false,
+    "satisfies_corrected_thm_A_with_t1_s_ge_1": true
+  },
+  "waring_cancellation_tests": {
+    "cancellation_example_d3_r2_m4": {
+      "holds_tensor_eq": true,
+      "connected_component_ranks": [
+        1,
+        1,
+        1
+      ],
+      "rank_of_union": 3,
+      "is_direct_sum_split": true,
+      "notes": "{v^3, -v^3} splits off as a t=0 component; remaining two are 1-to-1"
+    },
+    "d3_r2_m3_is_above_threshold": true,
+    "d3_r3_m4_is_below_threshold": true,
+    "d5_rR_m2R_multi_target_gap": "For d>=5 and t>=2, s >= 4(t-1)+1 = 2t + (2t-3) >= 2t + 1 > 2t"
+  },
+  "d5_counterexamples_verified": [
+    {
+      "k": 51,
+      "n": 35,
+      "R_equals_N_bitlen": 199,
+      "local_lb": 2,
+      "first_violating_t": 26,
+      "hall_gap_positive": true,
+      "hall_gap_digits": 58
+    },
+    {
+      "k": 64,
+      "n": 44,
+      "R_equals_N_bitlen": 265,
+      "local_lb": 2,
+      "first_violating_t": 33,
+      "hall_gap_positive": true,
+      "hall_gap_digits": 77
+    },
+    {
+      "k": 77,
+      "n": 53,
+      "R_equals_N_bitlen": 333,
+      "local_lb": 2,
+      "first_violating_t": 39,
+      "hall_gap_positive": true,
+      "hall_gap_digits": 97
+    },
+    {
+      "k": 139,
+      "n": 96,
+      "R_equals_N_bitlen": 684,
+      "local_lb": 2,
+      "first_violating_t": 70,
+      "hall_gap_positive": true,
+      "hall_gap_digits": 204
+    },
+    {
+      "k": 152,
+      "n": 105,
+      "R_equals_N_bitlen": 762,
+      "local_lb": 2,
+      "first_violating_t": 77,
+      "hall_gap_positive": true,
+      "hall_gap_digits": 227
+    },
+    {
+      "k": 165,
+      "n": 114,
+      "R_equals_N_bitlen": 840,
+      "local_lb": 2,
+      "first_violating_t": 83,
+      "hall_gap_positive": true,
+      "hall_gap_digits": 250
+    },
+    {
+      "k": 240,
+      "n": 166,
+      "R_equals_N_bitlen": 1313,
+      "local_lb": 2,
+      "first_violating_t": 121,
+      "hall_gap_positive": true,
+      "hall_gap_digits": 393
+    }
+  ]
+}

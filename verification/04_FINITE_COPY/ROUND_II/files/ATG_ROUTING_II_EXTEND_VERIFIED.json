@@ -1,0 +1,42 @@
+{
+  "range": [
+    51,
+    100
+  ],
+  "counts": {
+    "routing_failure": 3,
+    "certificate": 379,
+    "balance": 15306,
+    "binpack": 1277
+  },
+  "frontier_cases": 16965,
+  "routing_failures_frontier": [
+    [
+      51,
+      35
+    ],
+    [
+      64,
+      44
+    ],
+    [
+      77,
+      53
+    ]
+  ],
+  "all_two_copy_failures": [
+    [
+      51,
+      35
+    ],
+    [
+      64,
+      44
+    ],
+    [
+      77,
+      53
+    ]
+  ],
+  "seconds": 75.46617392799999
+}

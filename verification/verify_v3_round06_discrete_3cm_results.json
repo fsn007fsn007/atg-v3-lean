@@ -1,0 +1,34 @@
+{
+  "k_range": [
+    100,
+    400
+  ],
+  "total_tested": 301,
+  "zero_lp_sym_concave_passed": 286,
+  "pass_rate_pct": 95.02,
+  "failed_ks": [
+    104,
+    113,
+    116,
+    125,
+    134,
+    137,
+    146,
+    215,
+    218,
+    219,
+    224,
+    227,
+    236,
+    248,
+    269
+  ],
+  "last_failed_k": 269,
+  "consecutive_tail_range": [
+    270,
+    400
+  ],
+  "consecutive_tail_passed": "131/131",
+  "CONSECUTIVE_TAIL_100PCT_PASS": true,
+  "seconds": 24.842
+}

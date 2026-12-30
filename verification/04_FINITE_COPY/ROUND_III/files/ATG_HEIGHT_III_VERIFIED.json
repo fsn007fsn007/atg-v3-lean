@@ -1,0 +1,16 @@
+{
+  "cases": 44,
+  "nonunit_target_cases": 12,
+  "tensor_equations": 1118,
+  "max_entry_bit_length": 1033,
+  "by_configuration": {
+    "d=2,r=2,m=16": 8,
+    "d=3,r=2,m=24": 8,
+    "d=4,r=2,m=32": 8,
+    "d=5,r=2,m=40": 6,
+    "d=3,r=3,m=40": 8,
+    "d=4,r=3,m=56": 6
+  },
+  "failed_generations": 0,
+  "seconds": 0.07591953799965268
+}

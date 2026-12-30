@@ -1,0 +1,728 @@
+{
+  "tested": 3900,
+  "double_reverse_fail_examples": [
+    {
+      "k": 5,
+      "pnumer": [
+        19,
+        0,
+        0,
+        17,
+        14
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        7200,
+        194400,
+        1189600,
+        1808800,
+        0,
+        0
+      ],
+      "second_reverse_max": 11
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        19,
+        0,
+        15,
+        16,
+        0
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        8000,
+        208000,
+        1160000,
+        1824000,
+        0,
+        0
+      ],
+      "second_reverse_max": 11
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        17,
+        15,
+        0,
+        18,
+        0
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        12000,
+        212000,
+        1140000,
+        1836000,
+        0,
+        0
+      ],
+      "second_reverse_max": 11
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        0,
+        0,
+        13,
+        18,
+        19
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        5600,
+        167200,
+        1248800,
+        1778400,
+        0,
+        0
+      ],
+      "second_reverse_max": 11
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        18,
+        0,
+        0,
+        18,
+        14
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        9600,
+        195200,
+        1180800,
+        1814400,
+        0,
+        0
+      ],
+      "second_reverse_max": 11
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        15,
+        0,
+        17,
+        0,
+        18
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        12000,
+        212000,
+        1140000,
+        1836000,
+        0,
+        0
+      ],
+      "second_reverse_max": 11
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        17,
+        17,
+        0,
+        16,
+        0
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        14400,
+        220800,
+        1115200,
+        1849600,
+        0,
+        0
+      ],
+      "second_reverse_max": 11
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        2,
+        7,
+        20,
+        20,
+        1
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        0,
+        0,
+        1778400,
+        1248800,
+        167200,
+        5600
+      ],
+      "second_reverse_max": 11
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        16,
+        0,
+        0,
+        10,
+        17,
+        17
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        144000,
+        2352000,
+        13360000,
+        29648000,
+        18496000,
+        0,
+        0
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        0,
+        18,
+        0,
+        18,
+        16,
+        8
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        76800,
+        1740800,
+        12876800,
+        32716800,
+        16588800,
+        0,
+        0
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        20,
+        4,
+        20,
+        7,
+        2,
+        7
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        0,
+        0,
+        19468800,
+        27996800,
+        13756800,
+        2620800,
+        156800
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        3,
+        1,
+        20,
+        8,
+        20,
+        8
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        0,
+        0,
+        18604800,
+        29068800,
+        14124800,
+        2124800,
+        76800
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        20,
+        1,
+        20,
+        2,
+        2,
+        15
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        0,
+        0,
+        12312000,
+        40320000,
+        10448000,
+        896000,
+        24000
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        11,
+        15,
+        0,
+        18,
+        16,
+        0
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        144000,
+        2480000,
+        13616000,
+        28752000,
+        19008000,
+        0,
+        0
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        8,
+        2,
+        4,
+        20,
+        6,
+        20
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        0,
+        0,
+        19353600,
+        28185600,
+        13721600,
+        2585600,
+        153600
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        16,
+        18,
+        8,
+        18,
+        0,
+        0
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        76800,
+        1740800,
+        12876800,
+        32716800,
+        16588800,
+        0,
+        0
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        16,
+        2,
+        20,
+        1,
+        20,
+        1
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        0,
+        0,
+        10396800,
+        43836800,
+        9148800,
+        604800,
+        12800
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        13,
+        19,
+        14,
+        0,
+        0,
+        14
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        100800,
+        2572800,
+        13916800,
+        28044800,
+        19364800,
+        0,
+        0
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        20,
+        6,
+        2,
+        7,
+        20,
+        5
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        0,
+        0,
+        19656000,
+        27744000,
+        13712000,
+        2720000,
+        168000
+      ],
+      "second_reverse_max": 13
+    },
+    {
+      "k": 6,
+      "pnumer": [
+        4,
+        3,
+        9,
+        4,
+        20,
+        20
+      ],
+      "denominator": 20,
+      "integer_mass": [
+        0,
+        0,
+        19148800,
+        28620800,
+        13484800,
+        2572800,
+        172800
+      ],
+      "second_reverse_max": 13
+    }
+  ],
+  "fractional_lp_infeasible_examples": [
+    {
+      "k": 5,
+      "pnumer": [
+        19,
+        0,
+        0,
+        17,
+        14
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        19,
+        0,
+        15,
+        16,
+        0
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        17,
+        15,
+        0,
+        18,
+        0
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        0,
+        0,
+        13,
+        18,
+        19
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        18,
+        0,
+        0,
+        18,
+        14
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        15,
+        0,
+        17,
+        0,
+        18
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        17,
+        17,
+        0,
+        16,
+        0
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 5,
+      "pnumer": [
+        2,
+        7,
+        20,
+        20,
+        1
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 7,
+      "pnumer": [
+        0,
+        0,
+        19,
+        0,
+        20,
+        16,
+        15
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 7,
+      "pnumer": [
+        20,
+        1,
+        4,
+        0,
+        20,
+        5,
+        20
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 7,
+      "pnumer": [
+        18,
+        0,
+        15,
+        20,
+        17,
+        0,
+        0
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 7,
+      "pnumer": [
+        1,
+        4,
+        20,
+        20,
+        1,
+        20,
+        4
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 8,
+      "pnumer": [
+        20,
+        1,
+        20,
+        1,
+        20,
+        1,
+        14,
+        3
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 13,
+      "pnumer": [
+        5,
+        14,
+        19,
+        16,
+        0,
+        0,
+        19,
+        3,
+        16,
+        19,
+        0,
+        18,
+        1
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 14,
+      "pnumer": [
+        15,
+        7,
+        18,
+        1,
+        20,
+        16,
+        12,
+        20,
+        1,
+        1,
+        17,
+        4,
+        5,
+        3
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 15,
+      "pnumer": [
+        20,
+        17,
+        19,
+        7,
+        1,
+        2,
+        5,
+        17,
+        20,
+        4,
+        8,
+        5,
+        3,
+        20,
+        2
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 15,
+      "pnumer": [
+        20,
+        2,
+        19,
+        17,
+        18,
+        2,
+        8,
+        5,
+        6,
+        8,
+        20,
+        1,
+        9,
+        1,
+        14
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 15,
+      "pnumer": [
+        2,
+        20,
+        2,
+        17,
+        2,
+        15,
+        7,
+        5,
+        20,
+        20,
+        7,
+        1,
+        4,
+        18,
+        10
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "k": 15,
+      "pnumer": [
+        18,
+        10,
+        0,
+        18,
+        12,
+        2,
+        14,
+        3,
+        0,
+        0,
+        18,
+        19,
+        18,
+        7,
+        11
+      ],
+      "denominator": 20,
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    }
+  ],
+  "note": "LP infeasible is candidate only, finite tests not a general proof."
+}

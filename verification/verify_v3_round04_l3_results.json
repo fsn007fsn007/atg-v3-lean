@@ -1,0 +1,14 @@
+{
+  "pair_149_163_closed": true,
+  "pair_149_163_it": 175,
+  "pair_149_163_obj": 1.0000000000344553,
+  "pair_149_163_pattern_count": 51,
+  "pair_149_163_cardinality_fractions": {
+    "2": 0.0,
+    "3": 1.0
+  },
+  "range_4_150_status": "147/147 EXACT INTEGER CERTIFIED",
+  "ALL_147_EXACT_INT_PASS": true,
+  "asymptotic_l3_variance_v": 0.1001541901479878,
+  "seconds": 11.281
+}

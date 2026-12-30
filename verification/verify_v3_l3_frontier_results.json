@@ -1,0 +1,30 @@
+{
+  "k_range": [
+    4,
+    150
+  ],
+  "tested_frontier_pairs": 147,
+  "exact_integer_3copy_certified": 146,
+  "breakdown": {
+    "balance": 2,
+    "binpack": 1,
+    "lp_exact_int_cert": 143,
+    "failed_or_open": 1
+  },
+  "failures": [
+    [
+      149,
+      163,
+      190,
+      1.0000000001815228
+    ]
+  ],
+  "min_lp_obj": 1.00000000002487,
+  "worst_pair": [
+    148,
+    162,
+    1.00000000002487
+  ],
+  "ALL_EXACT_INT_PASS": false,
+  "seconds": 168.827
+}

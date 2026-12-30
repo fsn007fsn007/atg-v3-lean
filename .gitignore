@@ -1,2 +1,5 @@
 .lake/
 *.log
+verification/_*.c
+verification/_*.so
+__pycache__/
