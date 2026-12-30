@@ -1,0 +1,16 @@
+This repository vendors source files from two Apache-2.0 projects, ported to
+Lean v4.38.0-rc1 / Mathlib v4.38.0-rc1:
+
+* PaperLib/  — from google-deepmind/formal-papers, commit 829bf655
+  (https://github.com/google-deepmind/formal-papers),
+  licence: third_party_licenses/LICENSE-formal-papers
+* TauCeti/   — from TauCetiProject/TauCeti, commit 8da081f3
+  (https://github.com/TauCetiProject/TauCeti),
+  licence: third_party_licenses/LICENSE-TauCeti
+
+Only the import closure of PaperLib.Combinatorics.Enumerative.Touchard is
+included. All vendored files are unmodified: byte-identical to the upstream
+files at the commits above. TauCeti files keep their original copyright
+headers; the upstream PaperLib files carry no per-file headers.
+
+All files under ATG/ are original to this repository (Apache-2.0, see LICENSE).
